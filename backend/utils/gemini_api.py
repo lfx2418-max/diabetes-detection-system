@@ -22,8 +22,9 @@ def generate_meal_plan(patient_data, risk_level):
             raise ValueError("GEMINI_API_KEY not found in environment variables")
         
         genai.configure(api_key=api_key)
-        
-        # Use Gemini Pro model for text generation
+
+        # Use Gemini 1.5 Flash model for text generation (Google AI Studio)
+        # Note: Remove 'models/' prefix for Google AI Studio API keys
         model = genai.GenerativeModel('gemini-1.5-flash')
         
         # Extract patient info

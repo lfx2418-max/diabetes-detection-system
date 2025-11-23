@@ -24,8 +24,8 @@ def extract_lab_data(file_content, file_type):
             raise ValueError("GEMINI_API_KEY not found in environment variables")
         
         genai.configure(api_key=api_key)
-        
-        # Use Gemini Pro Vision model
+
+        # Use Gemini 1.5 Flash model (supports vision - Google AI Studio)
         model = genai.GenerativeModel('gemini-1.5-flash')
         
         # Prepare the image
